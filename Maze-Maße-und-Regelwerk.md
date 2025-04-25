@@ -57,3 +57,7 @@ Diese Spezifikationen ermöglichen eine konsistente und professionelle Umsetzung
 ---
 
 ### Quelle: https://ukmars.org/contests/contest-rules/micromouse-half-size/
+
+
+- Eine offizielle Quelle fehlt noch und sollte bei Bedarf nachgetragen werden.
+
