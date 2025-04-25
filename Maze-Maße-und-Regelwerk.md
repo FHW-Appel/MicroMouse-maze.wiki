@@ -53,3 +53,7 @@ Das Labyrinth (Maze), in dem der Micromouse fährt, ist präzise definiert:
 ---
 
 Diese Spezifikationen ermöglichen eine konsistente und professionelle Umsetzung unseres Projekts und sichern die Kompatibilität mit dem internationalen Wettbewerbssystem.
+
+---
+
+### Quelle: https://ukmars.org/contests/contest-rules/micromouse-half-size/
