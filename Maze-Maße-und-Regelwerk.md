@@ -21,8 +21,7 @@ Das Labyrinth (Maze), in dem der Micromouse fährt, ist präzise definiert:
 
 ### Wandgestaltung
 
-- **Seitenwände**: weiß  
-- **Oberseite der Wände**: rot  
+- **Seitenwände**: weiß   
 - **Bodenfläche**: schwarz, mit matter Farbe oder Lack gestrichen  
 - **Wandhöhe**: 2,5 cm  
 - **Wanddicke**: 0,6 cm  
