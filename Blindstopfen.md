@@ -2,7 +2,8 @@
 
 **Maße:**  
 - Quadratischer Sockel: **9,7 mm × 9,7 mm**  
-- Höhe: **5 mm**  
+- Höhe des Sockels: **5 mm**  
+- Gesamthöhe des Blindstopfens: **30 mm**  
 - Vier halbkreisförmige Aussparungen (weiblich) mit einem Durchmesser von **3,7 mm** (Radius **1,85 mm**)  
 
 **Vorteile und Funktion:**  
