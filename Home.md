@@ -8,7 +8,7 @@
 * [Innen- Außenwände Verbindungstechnik](https://github.com/FHW-Appel/MicroMouse-maze/wiki/Innen%E2%80%90---Au%C3%9Fenw%C3%A4nde-Verbindungstechnik)
 * [Schachbrett Verbindungstechnik](https://github.com/FHW-Appel/MicroMouse-maze/wiki/Schachbrett-Verbindungstechnik)
 * [Wandmodule](https://github.com/FHW-Appel/MicroMouse-maze/wiki/Wandmodule)
+* [Maze testen](https://github.com/FHW-Appel/MicroMouse-maze/wiki/Fertiges-Maze-testen)
 
 ## **Offene Issue-Wikis sind:**
 
-* [Maze testen](https://github.com/FHW-Appel/MicroMouse-maze/wiki/Fertiges-Maze-testen)
