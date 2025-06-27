@@ -5,7 +5,7 @@ Ziel dieses Tests ist es, sicherzustellen, dass das gebaute Half-Size-Micromouse
 
 ## Maßhaltigkeit und Struktur  
 - Das Maze besteht aus modularen Zellen mit den Maßen **9 cm × 9 cm**.  
-- Die maximale Gesamtgröße des Maze beträgt **32 × 32 Zellen**.  
+- Die maximale Gesamtgröße des Maze beträgt **3 x 3 Zellen**.  
 - Die Seitenwände sind in **Weiß** gehalten.  
 - Die Bodenfläche ist **schwarz**, mit matter Farbe oder Lack gestrichen, um Reflexionen zu minimieren.  
 - Die Wandhöhe beträgt **2,5 cm**.  
