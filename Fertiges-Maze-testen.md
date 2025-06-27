@@ -3,6 +3,15 @@
 ## Beschreibung  
 Ziel dieses Tests ist es, sicherzustellen, dass das gebaute Half-Size-Micromouse-Maze funktional ist und stabil genug für den Einsatz mit einer Micro Mouse. Überprüft wird, ob alle Verbindungen korrekt sind, keine Lücken zwischen den Wänden bestehen und die Struktur robust genug ist, um leichten Kollisionen standzuhalten.
 
+## Maßhaltigkeit und Struktur  
+- Das Maze besteht aus modularen Zellen mit den Maßen **9 cm × 9 cm**.  
+- Die maximale Gesamtgröße des Maze beträgt **32 × 32 Zellen**.  
+- Die Seitenwände sind in **Weiß** gehalten.  
+- Die Bodenfläche ist **schwarz**, mit matter Farbe oder Lack gestrichen, um Reflexionen zu minimieren.  
+- Die Wandhöhe beträgt **2,5 cm**.  
+- Die Wanddicke beträgt **0,6 cm**.  
+- Die Durchgangsbreite zwischen den Wänden beträgt **8,4 cm**.  
+
 ## Testbeschreibung  
 - Das komplette Maze wurde aufgebaut: **Check**  
 - Sichtprüfung auf saubere, feste Wandverbindungen: **Check**, maximale Stabilität bei drei Verbindungen  
@@ -19,4 +28,4 @@ Ziel dieses Tests ist es, sicherzustellen, dass das gebaute Half-Size-Micromouse
 
 ---
 
-Diese Tests stellen sicher, dass das Maze den Anforderungen für den praktischen Einsatz entspricht und gewährleisten eine zuverlässige Nutzung in Wettbewerben oder Testumgebungen.
+Diese Tests und Maßvorgaben gewährleisten, dass das Maze den Anforderungen für den praktischen Einsatz entspricht und eine zuverlässige Nutzung in Wettbewerben oder Testumgebungen ermöglicht.
