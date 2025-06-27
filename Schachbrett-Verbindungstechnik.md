@@ -4,6 +4,19 @@ Zur modularen und stabilen Verbindung der Bodenplatten des Half-Size-Micromouse-
 
 Jede Bodenplatte besitzt an ihren Ecken entsprechende Ausparungen zur Aufnahme der Stopfen. Es wurden drei unterschiedliche Typen von Bodenplatten konstruiert, jeweils angepasst an ihre Position im Gesamtsystem:
 
+### Kreuzverbindung (Kreuzelement) – Maße und Konstruktion
+
+Das zentrale Kreuzelement, das bei der Schachbrett-Verbindungstechnik unter den Bodenplatten zum Einsatz kommt, besitzt folgende Abmessungen:
+
+- **Gesamtaußenmaß:** 69,8 mm × 69,8 mm  
+- **Eckpfeile:** Vier quadratische Pfeilspitzen mit je 14,8 mm × 14,8 mm  
+- **Abstand vom Pfeilende bis zur Mitte:** Je Pfeil 28,43 mm  
+- **Dreieckshöhe der Pfeilspitzen:** 4,8 mm  
+- Technische Zeichnung: **[Boden_Kreuzverbindung.pdf](https://github.com/user-attachments/files/20949020/Boden_Kreuzverbindung.pdf)**
+
+Die Pfeilspitzen sind so gestaltet, dass sie präzise in die Ausparungen der Bodenplatten passen und mit den Verbindungsstopfen eine stabile, formschlüssige Verbindung gewährleisten. Durch die exakten Maße und die Ausformung der Pfeile wird ein sicherer Halt bei gleichzeitig einfacher Montage erreicht.
+Diese Konstruktion ermöglicht die modulare Verbindung der Bodenplatten an allen vier Seiten über das zentrale Kreuzelement, wodurch das Gesamtsystem seine Stabilität und Modularität erhält.
+
 ### Mittlere Platten
 - Format: **90 mm × 90 mm**  
 - An jeder Ecke eine **¼-Ausparung** für den Blindstopfen  
